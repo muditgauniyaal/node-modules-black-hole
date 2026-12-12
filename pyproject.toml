@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "node-modules-black-hole"
+version = "0.1.0"
+description = "Find every node_modules folder eating your disk, total the gigabytes, report locally. Deletes nothing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["node_modules", "disk", "cleanup", "javascript", "cli", "local-first"]
+
+[project.scripts]
+node-modules-black-hole = "node_modules_black_hole:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/node-modules-black-hole"
+
+[tool.setuptools]
+py-modules = ["node_modules_black_hole"]
